@@ -2,7 +2,7 @@
   <div>
   <code>~ $ whoami</code>
 
-Michael Santos 
+Mike
   <p>
     Sou estudante universitário de Análise e Desenvolvimento de Sistemas
     e estou iniciando minha trajetória na área de desenvolvimento de
@@ -36,19 +36,3 @@ Michael Santos
 
 
 </br>
-
----
-
-<div align="center">
-  <h3>Statistics</h3>
-  <table>
-    <tr>
-      <td align="center">
-        <img height="150em" src="https://github-readme-streak-stats.herokuapp.com/?user=wazdmike&hide_border=true&background=000000&side=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&currStreakLabel=ffffff&sideNums=ffffff&sideLabels=ffffff" />
-      </td>
-      <td align="center">
-       <img height="150em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=wazdmike&layout=compact&langs_count=7&hide=javascript,html,css&hide_border=true&bg_color=000000&text_color=ffffff&title_color=ffffff" />
-      </td>
-    </tr>
-  </table>
-</div>
